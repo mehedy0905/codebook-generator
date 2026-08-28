@@ -33,15 +33,13 @@ The generated codebook contains five columns:
 3. In the **Upload** cell, click **Choose Files** and select your `.dta` or `.xlsx` file.
 4. The codebook is generated and downloaded automatically as `codebook.xlsx`.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/codebook-generator/blob/main/codebook_generator.ipynb)
-
-> **Note:** Replace `YOUR_USERNAME` with your GitHub username after pushing.
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mehedy0905/codebook-generator/blob/main/codebook_generator.ipynb)
 
 ## Quick Start (Local Jupyter)
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/codebook-generator.git
+   git clone https://github.com/mehedy0905/codebook-generator.git
    cd codebook-generator
    ```
 
